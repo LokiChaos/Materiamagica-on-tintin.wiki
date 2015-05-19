@@ -8,12 +8,13 @@ This framework requires a POSIX compatible OS such as GNU/Linux, *BSD, or OS X. 
 * [curl](http://curl.haxx.se/)
 * tail (Ideally a version with inotify support for the follow flag)
 
-Most of these should be in your distro's package manager.
-
-# Debian/Ubuntu
+Most of these should be in your distro's package manager or are installed by default.
+# Linux
+On most Linux installs bash, GNU sed, GNU awk should already be installed.  tail, cut, and some other tools are also ubiquitous. 
+## Debian/Ubuntu
 TODO
 
-# Gentoo
+## Gentoo
 TODO
 
 # OS X
