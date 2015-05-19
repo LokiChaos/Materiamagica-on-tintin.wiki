@@ -10,3 +10,12 @@ This framework assumes (and to the extent it can, enforces) the following:
 Tintin++ scripts generally use aliases as subroutines that don't have return values.  This framework uses aliases that start with an underscore `(_)` internally.  Similarly to variables, a double-underscore prefix `(__)` denotes a temporary alias.
 
 Aliases that provide commands to be directly invoked in-game shouldn't start with an underscore.
+
+# Classes
+TODO
+
+# Actions
+Actions don't have a specific naming convention, as they don't have names.  However they merit mention here as defining a new action with an identical pattern to another one will clobber the old action.  Care should be taken to avoid unnecessary action definitions and that patterns are as specific as possible.  
+
+# Events
+Unlike actions, events have names.  TODO: add the naming convention for events
