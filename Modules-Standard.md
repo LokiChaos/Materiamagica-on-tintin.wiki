@@ -51,12 +51,8 @@ already, it will also intelligently load any dependencies of those as well.
 It will not load any already loaded modules, nor will it check already loaded
 module's dependencies.
 
-The modules MAY #read other files from the base <mod name>.tt or even use
-#class * read to read in other files, however, it is up to the module to
-clean up any other classes it might make.  Subclasses should adhere to
-tmpm_modulename_* for temporary classes and mod_modulename_* for persistent
-subclasses.  These clases are not autoremoved, but this convention prevents
-naming collisions.
+The modules MAY #read other files from the base <mod name>.tt or even use #class * read to read in other files, however, it is up to the module to clean up any other classes it might make.  Subclasses should adhere to tmpm_modulename_* for temporary classes and mod_modulename_* for persistent subclasses.  These clases are not autoremoved, but this convention prevents
+naming collisions.  
 
 # UNLOADING A MODULE:
 When a module is unloaded it will call modules/<mod name>/cleanup.tt this file
