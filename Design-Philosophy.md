@@ -6,5 +6,5 @@ Standards and tools provided by the framework for users to build upon:
 * [Actions](Actions) should raise events and whatever responses should hook to those.
 * [Naming conventions](Naming Conventions) for classes, aliases, functions, and variables.
 * Scripting conventions to keep stale variables and aliases from hanging around.
-* Module system to provide a standard way to load/unload shared scripts both at client startup and during play.
+* [Module system](Module System) to provide a standard way to load/unload shared scripts both at client startup and during play.
 * Common library that provides useful programming tools to limit code duplication within the framework and limit how often users will need to reinvent the wheel.
