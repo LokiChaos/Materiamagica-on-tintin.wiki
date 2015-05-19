@@ -9,10 +9,10 @@ Advantages include:
 * The user can hook to actions and think in terms of semantics rather than worrying about the specifics of pattern matching.  This also means user's hooks to core events automatically benefit from any updates in Core to accommodate game changes to strings.  eg: If the string for a specific status effect changes the user's handler will still fire and they need not manually update any action matching.
 
 # Using the Event System
-`_event_register {eventName} {handlerName} {command}` Registers a handler named handerName to eventName to execute command.  
+`_event_register {eventName} {handlerName} {command}` Registers a handler named handerName to the named event to execute command.  
 
 
-`_event_oneshot {eventName} {handlerName} {command}` Registers a handler named handlerName to eventName to execute command once then unregistering itself.  
+`_event_oneshot {eventName} {handlerName} {command}` Registers a handler named handlerName to named event to execute command once then unregistering itself.  
 
 
 `_event_remove_event {eventName}` Removes all handler registrations to the named event.  
