@@ -1,5 +1,5 @@
 # About the Event System
-This framework makes extensive use of an event handling system.  [Actions](Actions) can raise events and the event system will call all registered handlers.  Handlers can be defined at any time and can be individually deleted at any time.  For a list of events provided by Core, see: [Core Events](Core Events).
+This framework makes extensive use of an event handling system.  This is distinct from the tintin++ [#event](Event) command.  [Actions](Actions) can raise events and the event system will call all registered handlers.  Handlers can be defined at any time and can be individually deleted at any time.  For a list of events provided by Core, see: [Core Events](Core Events).
 
 Advantages include:
 * Keeping related code together and not requiring multiple-unrelated subunits to be in a single action.
