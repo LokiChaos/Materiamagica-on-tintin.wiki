@@ -2,9 +2,9 @@
 This lists all events provided, when they are raised and what arguments a handler can expect to receive from them.  User's can freely hook to these to allow custom responses.
 
 ## Session Events
-`session_connect` Raised when a session is successfully started and connects to the game server.
-`session_login <login|reconnect>` Raised after a successful login.  First argument is either login or reconnect based on if this is a fresh login or if the server is reconnecting the session.
-`session_disconnect` Raised after the connection to the game server is terminated.  It _will_ be called after quitting, as well as after a reboot, crash, or Internet disruption causes a disconnect.
+`session_connect` Raised when a session is successfully started and connects to the game server.  
+`session_login <login|reconnect>` Raised after a successful login.  First argument is either login or reconnect based on if this is a fresh login or if the server is reconnecting the session.  
+`session_disconnect` Raised after the connection to the game server is terminated.  It _will_ be called after quitting, as well as after a reboot, crash, or Internet disruption causes a disconnect.  
 
 ## Equipment Inventory and Item Related Events
 ### equip event
