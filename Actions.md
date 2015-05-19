@@ -1,9 +1,9 @@
-Tintin++ has a powerful trigger/action system.  It can use both its own pattern matching as well as PCRE.  However, there is one notable limitation: only one action can ever be triggered by a single line from the MUD.  This means even if multiple actions match, only the first will execute.  To overcome this there is the event system.  Most Core actions raise an event and that will call all handlers registered to that event.
+Tintin++ has a powerful trigger/action system.  It can use both its own pattern matching as well as PCRE.  However, there is one notable limitation: only one action can ever be triggered by a single line from the MUD.  This means even if multiple actions match, only the first will execute.  To overcome this there is the event system.  Most Core actions raise an [event](Event System) and that will call all handlers registered to that event.
 
-Users should hook to these events if there is already an action in Core.  Should there not be an action the user is encouraged to have that trigger raise and event and document it so that others can register with it.  This prevents the case where two actions conflict and one is not called.
+Users should hook to these events if there is already an action in Core.  Should there not be an action the user is encouraged to have that trigger raise an event and document it so that others can register with it.  This prevents the case where two actions conflict and one is not called.
 
 A few things to keep in mind when adding a new action:
-* Many actions are provided in Core, check to see if hooking to an existing event is possible before adding a new action.
+* Many actions are provided in Core, check to see if hooking to an [existing event](Core Event) is possible before adding a new action.
 * Action patterns should be a strict as possible, both to limit blocking other actions and to prevent mis-triggers.
 * The default priority is 5, Core generally uses this so if there is a specific reason to override using a priority less than 5 will always match first.  Priorities higher than 5 will only be checked if no Core actions match.
 * If an action's trigger line can only appear under certain circumstances, consider using the Class system to only keep an action loaded when required.  Core follows this convention and attempts to keep the fewest possible actions loaded.  While the matching code is very efficient, keeping unnecessary actions loaded does slow things down or might inadvertently interfere with other actions.
