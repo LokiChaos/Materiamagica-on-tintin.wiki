@@ -49,4 +49,7 @@ Command: #action {search string} {commands} {priority}
          Actions can be triggered by the showme command.
 ```
 
-It should be noted using %0 in the actions commands will reference the entire matching line.
+Other helpful notes:
+* It should be noted using %0 in the actions commands will reference the entire matching line.
+* The utility library provides the alias std_action_oneshot to make actions that fire once and remove themselves.
+* Creating an action with __exactly__ the same pattern will replace the existing action entirely.  Be careful especially with one-shot actions to not clobber an existing action.
