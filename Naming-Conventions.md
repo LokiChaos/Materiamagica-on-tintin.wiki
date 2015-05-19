@@ -7,6 +7,6 @@ This framework assumes (and to the extent it can, enforces) the following:
 * Variables of the form `${:%*}` are used for persistent variables system.  Excepting internally when saving and loading values no variable should ever start with a colon.
 
 # Aliases
-Tintin++ scripts generally use aliases as subroutines that don't have return values.  This framework uses aliases that start with an underscore `(\_)` internally.  Similarly to variables, a double-underscore prefix `(\_\_)` denotes a temporary alias.
+Tintin++ scripts generally use aliases as subroutines that don't have return values.  This framework uses aliases that start with an underscore `(_)` internally.  Similarly to variables, a double-underscore prefix `(__)` denotes a temporary alias.
 
 Aliases that provide commands to be directly invoked in-game shouldn't start with an underscore.
