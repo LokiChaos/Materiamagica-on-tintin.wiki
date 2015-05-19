@@ -1,4 +1,4 @@
-Tintin++ has its own glob-style matching system that is a bit friendlier than regular expressions for [#Actions](Actions) and [#RegEx](RegEx)  This does come at the cost of more limited precision in matches.  Most patterns in Core user these rather than PCRE.  
+Tintin++ has its own glob-style matching system that is a bit friendlier than [regular expressions](PCRE) for [#Actions](Actions) and [#RegEx](RegEx)  This does come at the cost of more limited precision in matches.  Most patterns in Core user these rather than PCRE.  
 Valid patterns:
 ```
 Anchors:
