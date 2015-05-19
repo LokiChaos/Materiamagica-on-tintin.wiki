@@ -9,3 +9,12 @@ This framework requires a POSIX compatible OS such as GNU/Linux, *BSD, or OS X. 
 * tail (Ideally a version with inotify support for the follow flag)
 
 Most of these should be in your distro's package manager.
+
+# Debian/Ubuntu
+TODO
+
+# Gentoo
+TODO
+
+# OS X
+TODO
