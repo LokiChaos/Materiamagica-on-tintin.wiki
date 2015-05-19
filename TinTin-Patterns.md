@@ -27,7 +27,8 @@ Case-sensitivity Toggling:
       %I matching becomes case sensitive (default).
 
 Control-Code preservation:
-      ~ At the start of a pattern preserves all ANSI control/color codes.
+      ~ At the start of a pattern preserves all
+        ANSI control/colour codes.
 ```
 
 `~` Is highly important as any action that the user wants to preserve colours in must use this.
