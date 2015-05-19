@@ -6,7 +6,7 @@ The events tintin++ supports are:
   [DAY                 ] [ ] Triggers each day or given day.
   [HOUR                ] [ ] Triggers each hour or given hour.
   [END OF PATH         ] [X] Triggers when walking the last room.
-  [IAC                 ] [ ] Triggers on telopt negotiation.
+  [IAC                 ] [X] Triggers on telopt negotiation.
   [MAP ENTER MAP       ] [ ] Triggers when entering the map.
   [MAP ENTER ROOM      ] [ ] Triggers when entering a map room.
   [MAP EXIT MAP        ] [ ] Triggers when exiting the map.
