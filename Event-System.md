@@ -22,3 +22,34 @@ Advantages include:
 `_event_remove_specific {eventName} {handlerName}` Removes the named hander from the named event.  
 
 `_event_raise {eventName} [...]`  Raises the named event calling all registered handlers.  Any additional arguments are passed to every handler.  
+
+# Examples
+## Responding to an existing event
+This is a classic auto-stand trigger example.  Note: this is totally not game legal.  
+```
+_register_event {state_slip} {autoS} {_AutoStand};
+
+#alias {_AutoStand}
+{
+	#nop %1;
+	stand;
+}
+```
+This defines an alias `_AutoStand` and registers it as a handler for the `state_slip` event.  Anytime the player slips and falls or is blown down the event will be raised and this will cause the handler to send the stand command to the game.  The `#nop %1` is required to gobble up any arguments.  Every event handler should either make use of potential arguments or use a dummy `#nop` to absorb them.  The reasons have to do with how tintin++ aliases parse arguments.
+
+## Creating your own event
+The user can raise events with any name, if there are no handlers then simply nothing happens.  Care should be taken to name an event such that it doesn't collide with either an existing [Core Event](Core Events) or other customization's events.  Raising an event is as simple as:
+```
+#act {^You slip and fall.$} {
+	_event_raise {state_slip};
+}
+```
+This is an existing action and event, but it illustrates all that is needed to raise an event.
+
+If you wish to pass arguments, if an event's handlers might required some specific information or if an event can be raised under different circumstances and a handler might need to differentiate them, then you put them after the event name.
+```
+#act {^You take %d of %* from %*.$} {
+	_event_raise {item} {get} {container} {%2} {%1} {%3};
+}
+```
+This will raise the 'item' event which has the arguments 'get container \<item\> \<count\> \<container name\>'  The 'get' and 'container' are subtypes of the 'item' event in this example, but the user is free to decide what semantics are associated with any of an events arguments when creating new events.
