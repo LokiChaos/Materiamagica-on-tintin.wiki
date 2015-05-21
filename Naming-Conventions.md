@@ -1,4 +1,4 @@
-Because tintin++ lacks any concept of scope or namaspaces care must be taken to avoid inadvertently clobbering variables, aliases, and functions.  
+Because tintin++ lacks any concept of scope or namaspaces care must be taken to avoid inadvertently clobbering [variables](Variables), [aliases](Aliases), and [functions](Functions).  
 # Variables
 This framework assumes (and to the extent it can, enforces) the following:
 * Variables of the form `${__%*}` are temporary local variables and can be freely set or #unvar'd  They should be used internally within a single alias or action and then cleaned up as soon as they are no longer needed.
