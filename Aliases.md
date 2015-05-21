@@ -5,7 +5,7 @@ Aliases are expressions that are shorthand for longer/more complex commands.  Th
 }
 ```
 
-This framework uses aliases extensively as part of the [event handler](Event System), standard library, and internally to isolate code into logical units.  Aliases used as internal subroutines or event handlers are, [by convention](Naming-Conventions#aliases), prepended with an underscore `(\_)`.  There is a wildcard alias defined to catch and print an error should any undefined alias be called starting with an underscore.  
+This framework uses aliases extensively as part of the [event handler](Event System), standard library, and internally to isolate code into logical units.  Aliases used as internal subroutines or event handlers are, [by convention](Naming-Conventions#aliases), prepended with an underscore `(_)`.  There is a wildcard alias defined to catch and print an error should any undefined alias be called starting with an underscore.  
 
 Aliases can accept arguments, they are referenced by the Tintin++ standard `%[1-99]` and `%0` references all arguments as one unit.  Normally arguments are space delineated, but `{}` may be used to demarcate arguments.  For example:
 ```
