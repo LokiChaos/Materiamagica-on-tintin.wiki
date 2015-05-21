@@ -1,4 +1,4 @@
-Aliases are expressions that are shorthand for longer/more complex commands.  They server a dual-purpose in Tintin++.  The obvious use is creating easier to type commands for the user to invoke while playing, the other is to create subroutines to reduce redundant code or isolate sections for clarity.  To define an alias:
+Aliases are expressions that are shorthand for longer/more complex commands.  They serve a dual-purpose in Tintin++.  The obvious use is creating easier to type commands for the user to invoke while playing, the other is to create subroutines to reduce redundant code or isolate sections for clarity.  To define an alias:
 ```
 #alias {myAlias} {
 	#echo {This is printed when myAlias is called};
