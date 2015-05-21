@@ -46,7 +46,7 @@ The user can raise events with any name, if there are no handlers then simply no
 ```
 This is an existing action and event, but it illustrates all that is needed to raise an event.
 
-If you wish to pass arguments, if an event's handlers might required some specific information or if an event can be raised under different circumstances and a handler might need to differentiate them, then you put them after the event name.
+If you wish to pass arguments, if an event's handler(s) might required some specific information or if an event can be raised under different circumstances and a handler might need to differentiate them, then you put them after the event name.
 ```
 #act {^You take %d of %* from %*.$} {
 	_event_raise {item} {get} {container} {%2} {%1} {%3};
