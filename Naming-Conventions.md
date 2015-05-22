@@ -12,7 +12,12 @@ Tintin++ scripts generally use [aliases](Aliases) as subroutines that don't have
 Aliases that provide commands to be directly invoked in-game shouldn't start with an underscore.
 
 # Classes
-TODO
+Note: this is being changed over.  Formerly _ was used to provide delineation.  
+Classes use a hierarchal namespace delineated with `/` CamelCase is preferred to make multi-word sections more readable.  The following are reserved and/or have special meaning:
+`core/*`  
+Contains all classes that are part of the core system.  
+`rc/*`  
+Is reserved for the automatically assigned classes for the 'run command' system.  This makes it easy to re-load as the user develops their own customizations.
 
 # Actions
 Actions don't have a specific naming convention, as they don't have names.  However they merit mention here as defining a new action with an identical pattern to another one will clobber the old action.  Care should be taken to avoid unnecessary action definitions and that patterns are as specific as possible.  
