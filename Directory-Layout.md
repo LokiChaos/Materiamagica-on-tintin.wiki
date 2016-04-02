@@ -41,17 +41,17 @@ Each session has it's own structure in char/
 char/$SESSION/
 ├── caps.sh
 ├── coreConfig.tt
-├── local
-├── log
-├── modules
+├── local/
+├── log/
+├── modules/
 ├── modulesConfig.tt
-├── rc
+├── rc/
 │   ├── actions.tt
 │   ├── alias.tt
 │   ├── events.tt
 │   ├── macros.tt
 │   └── subs.tt
-└── var
+└── var/
     ├── cmdhistory.hist
     ├── lastSessionBackup.tt
     └── persistent.tt
