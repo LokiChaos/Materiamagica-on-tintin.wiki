@@ -1,24 +1,25 @@
 This framework resides in just one directory, it is intended to be installed in a user's home directory (default is `/home/$USER/.tt`).  The `./bin` should be added to the user's `$PATH`.
 
 ```
-├── bin
-├── char
-├── core
+├── bin/
+├── char/
+├── core/
 │   ├── ...
 │
-├── data
-├── doc
-├── etc
-│   └── skel
-│       ├── log
-│       └── var
-├── lib
-│   └── precomp
-├── maps
-├── modules
+├── data/
+├── doc/
+├── etc/
+│   └── skel/
+│       ├── log/
+│       └── var/
+├── lib/
+├── libexec/
+│   └── precomp/
+├── maps/
+├── modules/
 │   ├── ...
 │
-└── tmp
+└── tmp/
 ```
 `bin/` contains shell scripts that should be in `$PATH` so that the user can directly run them.  
 `char/` contains subdirectories that contain the per-session/character config files, customb scripts, and log files.  
