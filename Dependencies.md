@@ -1,5 +1,5 @@
 This framework requires a POSIX compatible OS such as GNU/Linux, *BSD, or OS X.  Specific requirements are:
-* [tintin++ 2.00.9 or newer](http://tintin.sourceforge.net/)
+* [tintin++ 2.01.1](http://tintin.sourceforge.net/)
 * [bash shell](https://www.gnu.org/software/bash/)
 * [tmux 1.9 or newer](http://tmux.sourceforge.net/)
 * [perl](https://www.perl.org/)
